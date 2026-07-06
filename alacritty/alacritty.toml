@@ -1,0 +1,21 @@
+[window]
+decorations = "none"
+padding = { x = 8, y = 8 }
+opacity = 0.80
+
+[colors.primary]
+background = "#121c20"
+foreground = "#ffffba"
+
+[colors.normal]
+green = "#09b2e8"
+
+[colors.cursor]
+text = "#1e1e2e"
+cursor = "#F5e0dc"
+
+[selection]
+save_to_clipboard = true
+
+
+
