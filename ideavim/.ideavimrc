@@ -1,0 +1,30 @@
+set number
+set relativenumber
+set ignorecase
+set smartcase
+set incsearch
+set hlsearch
+set scrolloff=8
+set idearefactormode=keep
+set clipboard+=unnamed
+set surround
+set commentary
+set multiple-cursors
+set matchit
+set argtextobj
+set NERDTree
+set ideajoin
+set ideaput
+set ideastatusicon=gray
+set clipboard+=ideaput
+let mapleader=" "
+nnoremap <leader>u :action FindUsages<CR>
+nnoremap ,u :action Rerun<CR>
+map <leader>r <Action>(Run)
+map <leader>R <Action>(Rerun)
+nnoremap <leader>j ]m
+nnoremap <leader>k [m
+nnoremap <leader>d :action GoToDeclaration<CR>
+map <leader>n <Action>(Rename)
+Plug 'preservim/nerdtree'
+map <c-t> :NERDTree<CR>
